@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christ the King College</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Christ the King College</a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#academics">Academics</a>
+        <a href="#admissions">Admissions</a>
+        <a href="#portal">Portal</a>
+        <a href="#apply" class="button button-secondary">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Welcome to Excellence</p>
+          <h1>Designing Future Leaders with Strong Character and Academic Rigor</h1>
+          <p class="hero-text">Christ the King College combines a deep tradition of academic excellence with modern campus experiences, preparing students for success in a connected world.</p>
+          <div class="hero-actions">
+            <a href="#admissions" class="button button-primary">Start Your Application</a>
+            <a href="#academics" class="button button-outline">Explore Programs</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="panel-card">
+            <strong>Upcoming Orientation</strong>
+            <p>Join our virtual campus tour on July 18 and meet faculty, students, and staff.</p>
+          </div>
+          <div class="panel-card panel-highlight">
+            <strong>Admissions Deadline</strong>
+            <p>Applications for Fall 2026 are open through August 15.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="academics" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Core Academic Programs</p>
+          <h2>Strong programs for a meaningful education</h2>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card">
+            <h3>Business Administration</h3>
+            <p>Prepare for leadership with courses in management, finance, and entrepreneurship.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Science & Technology</h3>
+            <p>Engage in labs, research, and technology-driven learning across STEM disciplines.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Arts & Humanities</h3>
+            <p>Build communication, creativity, and critical thinking through rich cultural studies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="section">
+      <div class="container admissions-grid">
+        <div>
+          <div class="section-header">
+            <p class="eyebrow">Admissions</p>
+            <h2>Your journey starts with Christ the King College</h2>
+          </div>
+          <p>Submit your application, explore financial aid opportunities, and connect with our admissions advisors for step-by-step guidance.</p>
+          <ul class="admissions-list">
+            <li>Personalized application support</li>
+            <li>Scholarships and grants available</li>
+            <li>Flexible enrollment options</li>
+          </ul>
+          <a href="#apply" class="button button-primary">Apply Today</a>
+        </div>
+        <div class="news-panel">
+          <h3>Campus Announcements</h3>
+          <article class="news-item">
+            <time datetime="2026-06-01">June 1, 2026</time>
+            <p>New student housing and study spaces are now open for the fall semester.</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-05-17">May 17, 2026</time>
+            <p>CTKC ranked among the top colleges for student satisfaction and academic support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portal" class="section section-alt portal-section">
+      <div class="container portal-grid">
+        <div>
+          <div class="section-header">
+            <p class="eyebrow">Student Portal</p>
+            <h2>Access course materials, announcements, and campus tools</h2>
+          </div>
+          <p>Current students can log in to manage schedules, view grades, and stay connected with campus life.</p>
+          <a href="#" class="button button-outline">Visit Portal</a>
+        </div>
+        <div class="portal-callout">
+          <strong>Need help?</strong>
+          <p>Contact our campus support team for login assistance and student resources.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="apply" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>Contact Admissions</h2>
+        <p>Ready to take the next step? Send us a message and our admissions team will respond within one business day.</p>
+      </div>
+      <form id="contact-form" class="contact-form" aria-label="Admissions contact form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your full name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell us what you’d like to know" required></textarea>
+        </label>
+        <button type="submit" class="button button-primary">Send Message</button>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="container footer-meta">
+      <p>© 2026 Christ the King College. Empowering students for academic excellence.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
